@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Control Empresarial</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="encabezado">
+    <h1>Panel de Control Empresarial</h1>
+    <p>Ventas, Inventario y Rendimiento de Empleados</p>
+  </header>
+
+  <main class="contenedor-principal">
+    <section class="panel-controles">
+      <label for="buscador">Buscar:</label>
+      <input type="text" id="buscador" placeholder="Escribe para filtrar o presiona Esc...">
+      <button type="button" id="btn-toggle-resumen">Mostrar / Ocultar Resumen</button>
+    </section>
+
+    <section id="resumen-kpis" class="grid-kpis">
+      <article class="tarjeta">
+        <h2>Ventas</h2>
+        <p class="dato-kpi">$148,500</p>
+        <p class="detalle-kpi">Meta mensual cumplida</p>
+      </article>
+
+      <article class="tarjeta">
+        <h2>Inventario</h2>
+        <p class="dato-kpi">320 unidades</p>
+        <p class="detalle-kpi">18 artículos con stock bajo</p>
+      </article>
+
+      <article class="tarjeta">
+        <h2>Rendimiento de Empleados</h2>
+        <p class="dato-kpi">91%</p>
+        <p class="detalle-kpi">Evaluación del periodo</p>
+      </article>
+    </section>
+
+    <section class="seccion-tabla">
+      <h2>Detalle Operativo</h2>
+      <table id="tabla-operativa">
+        <thead>
+          <tr>
+            <th>Área</th>
+            <th>Elemento</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ventas</td>
+            <td>Zona Norte</td>
+            <td>Completado</td>
+          </tr>
+          <tr>
+            <td>Inventario</td>
+            <td>Laptops</td>
+            <td>Stock bajo</td>
+          </tr>
+          <tr>
+            <td>Empleados</td>
+            <td>Atención al Cliente</td>
+            <td>Destacado</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
